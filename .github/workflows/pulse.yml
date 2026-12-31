@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "17 5 * * *"
   workflow_dispatch:
+  issues:
+    types: [opened]
   push:
     paths:
       - ".github/scripts/pulse.mjs"
@@ -11,24 +13,38 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: pulse
 
 jobs:
   draw:
+    if: github.event_name != 'issues' || github.event.issue.title == 'Leave a mark'
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    env:
+      QUEUE_FILE: /tmp/mark-queue.txt
     steps:
       - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
       - run: node .github/scripts/pulse.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - name: Commit if the line changed
+      - name: Commit if anything changed
         run: |
-          git add pulse-dark.svg pulse-light.svg
+          git add pulse-dark.svg pulse-light.svg .github/marks.json README.md
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update activity line"
+          git pull --rebase
           git push
+      - name: Thank visitors and close their issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          while read -r number; do
+            gh issue close "$number" --comment "You're on the line. Your dot sits on today's date, and it will drift left and fade over the next year. Come back any time and it moves to the new day." < /dev/null
+          done < "$QUEUE_FILE"

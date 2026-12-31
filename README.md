@@ -1,17 +1,30 @@
 <!--
-CHARLES'S GITHUB README
 
-Like this? You're welcome to take pieces of it for your own profile.
-Please don't copy the whole thing: the links all point to me.
+You opened the source. I would have too.
 
-The line at the top is my real activity, redrawn daily by
-.github/workflows/pulse.yml. It works for any account as is.
+The line at the top is real: my past year on GitHub, redrawn every night.
+Each small dot on it is a person who stopped by. There's no server and
+no database. The issue tracker is the queue, and one script does the rest:
+
+    .github/scripts/pulse.mjs
+
+It works on any account, so take it if you like it.
+
+If you read the source before the bio, we'd probably get along.
+Say hi, and tell me you came in through the comment:
+
+    https://linkedin.com/in/knappcharles
+
+Charles
+
 -->
 
+<a href="https://github.com/OWNER/REPO/issues/new?title=Leave%20a%20mark&amp;body=Press%20Create%20and%20a%20small%20dot%20appears%20on%20the%20line%2C%20on%20today%27s%20date.%20That%27s%20all%20this%20does.">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./pulse-dark.svg">
-  <img src="./pulse-light.svg" width="100%" alt="My GitHub activity over the past year" title="My past year on GitHub, redrawn daily">
+  <img src="./pulse-light.svg" width="100%" alt="My GitHub activity over the past year" title="My past year on GitHub. Click to leave a dot on it.">
 </picture>
+</a>
 
 I'm co-founder and CTO of **[PlayerBay](https://www.playerbay.com)**, a gaming marketplace I'm building end to end. I'm at my best in the high-stakes parts:
 
@@ -31,5 +44,7 @@ Strong typing, clean domain models, and small, well-tested changes hold it toget
 </table>
 
 Building something with payments, marketplaces or auth in it? I'm always happy to talk shop.
+
+Just passing through? [Leave a dot on the line](https://github.com/OWNER/REPO/issues/new?title=Leave%20a%20mark&body=Press%20Create%20and%20a%20small%20dot%20appears%20on%20the%20line%2C%20on%20today%27s%20date.%20That%27s%20all%20this%20does.).
 
 **[PlayerBay](https://www.playerbay.com)** &nbsp;&nbsp; **[LinkedIn](https://linkedin.com/in/knappcharles)** &nbsp;&nbsp; **[CodePen](https://codepen.io/charlesknapp)** &nbsp;&nbsp; **[Instagram](https://instagram.com/charley.web)**
