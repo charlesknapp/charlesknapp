@@ -19,7 +19,7 @@ Charles
 
 -->
 
-<a href="https://github.com/OWNER/REPO/issues/new?title=Leave%20a%20mark&amp;body=Press%20Create%20and%20a%20small%20dot%20appears%20on%20the%20line%2C%20on%20today%27s%20date.%20That%27s%20all%20this%20does.">
+<a href="https://github.com/charlesknapp/charlesknapp/issues/new?title=Leave%20a%20mark&amp;body=Call%20it%20anything%20you%20like%2C%20then%20press%20Create.%20A%20small%20dot%20appears%20on%20the%20line%2C%20on%20today%27s%20date.">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./pulse-dark.svg">
   <img src="./pulse-light.svg" width="100%" alt="My GitHub activity over the past year" title="My past year on GitHub. Click to leave a dot on it.">
@@ -45,6 +45,6 @@ Strong typing, clean domain models, and small, well-tested changes hold it toget
 
 Building something with payments, marketplaces or auth in it? I'm always happy to talk shop.
 
-Just passing through? [Leave a dot on the line](https://github.com/OWNER/REPO/issues/new?title=Leave%20a%20mark&body=Press%20Create%20and%20a%20small%20dot%20appears%20on%20the%20line%2C%20on%20today%27s%20date.%20That%27s%20all%20this%20does.).
+Just passing through? [Leave a dot on the line](https://github.com/charlesknapp/charlesknapp/issues/new?title=Leave%20a%20mark&body=Call%20it%20anything%20you%20like%2C%20then%20press%20Create.%20A%20small%20dot%20appears%20on%20the%20line%2C%20on%20today%27s%20date.).
 
 **[PlayerBay](https://www.playerbay.com)** &nbsp;&nbsp; **[LinkedIn](https://linkedin.com/in/knappcharles)** &nbsp;&nbsp; **[CodePen](https://codepen.io/charlesknapp)** &nbsp;&nbsp; **[Instagram](https://instagram.com/charley.web)**

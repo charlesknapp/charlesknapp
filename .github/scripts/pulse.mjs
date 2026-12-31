@@ -1,9 +1,9 @@
 // Draws the past year of GitHub activity as a single line, plus one small dot
 // for each visitor who left a mark. No dependencies.
 //
-// Open issues titled "Leave a mark" are the queue. Every run reads all of them,
-// so nothing is lost if runs overlap or fail. The workflow closes them once the
-// new line is pushed.
+// Open issues are the queue, whatever people call them. Every run reads all of
+// them, so nothing is lost if runs overlap or fail. The workflow closes them once
+// the new line is pushed. Label an issue "keep" to leave it alone.
 import { readFile, writeFile } from "node:fs/promises";
 
 const { GITHUB_TOKEN, GITHUB_REPOSITORY: repo, GITHUB_REPOSITORY_OWNER: login } = process.env;
@@ -15,7 +15,7 @@ const HEIGHT = 150;
 const PAD = { top: 38, right: 16, bottom: 16, left: 2 };
 const SMOOTHING_DAYS = 3;
 
-const MARK_TITLE = "Leave a mark";
+const KEEP_LABEL = "keep";
 const MARKS_FILE = ".github/marks.json";
 const QUEUE_FILE = process.env.QUEUE_FILE ?? "queue.txt";
 const MARK_RADIUS = 1.7;
@@ -64,7 +64,7 @@ async function fetchQueue() {
     issues.push(...batch);
     if (batch.length < 100) break;
   }
-  return issues.filter((i) => !i.pull_request && i.user && i.title.trim() === MARK_TITLE);
+  return issues.filter((i) => !i.pull_request && i.user && !i.labels.some((l) => l.name === KEEP_LABEL));
 }
 
 // One dot per person. Coming back moves it to the new date.
