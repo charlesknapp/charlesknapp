@@ -1,68 +1,35 @@
-<!-- CHARLE'S GITHUB README
+<!--
+CHARLES'S GITHUB README
 
-WELCOME TO MY GITHUB README CONTENT
-LIKE THIS CONTENT? YOU ARE MORE THAN
-WELCOME TO TAKE SOME PIECES AND USE
-THEM ON YOUR PROFILE!
+Like this? You're welcome to take pieces of it for your own profile.
+Please don't copy the whole thing: the links all point to me.
 
-DO NOT FULLY COPY-PASTE ALL OF THE CONTENT,
-YOU WILL NEED TO EDIT A LOT OF PROPERTIES
-OF THE CONTENT TO MAKE SURE YOUR USER
-IS LINKED IN THE CORRECT SPACE.
+The line at the top is my real activity, redrawn daily by
+.github/workflows/pulse.yml. It works for any account as is.
+-->
 
-END -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./pulse-dark.svg">
+  <img src="./pulse-light.svg" width="100%" alt="My GitHub activity over the past year" title="My past year on GitHub, redrawn daily">
+</picture>
 
-Full-stack engineer and co-founder / CTO of **[PlayerBay](https://www.playerbay.com)** — a gaming marketplace I'm building end to end, from the database schema to the checkout button.
+I'm co-founder and CTO of **[PlayerBay](https://www.playerbay.com)**, a gaming marketplace I'm building end to end, from the database schema to the checkout button. I'm at my best in the high-stakes parts:
 
-I work across the whole stack, but I'm at my best in the high-stakes parts of a product - **payments** (card and crypto, escrow, payouts, refunds, fraud and velocity controls), **auth and access control** (sessions, RBAC, ban-evasion detection), and the **real-time systems** that keep an order in sync for everyone watching it. Strong typing, clean domain models, and small well-tested changes keep the projects going smoothly.
+**Payments.** Card and crypto, escrow, payouts, refunds, fraud and velocity controls.
 
-**Languages & Frameworks**
-&nbsp;
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat&logo=zod&logoColor=white)
+**Auth and access.** Sessions, RBAC, ban-evasion detection.
 
-**Data & Real-time**
-&nbsp;
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat&logo=mongoose&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socketdotio&logoColor=white)
+**Real-time.** Keeping an order in sync for everyone watching it.
 
-**Payments & Observability**
-&nbsp;
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
-![PostHog](https://img.shields.io/badge/PostHog-1D4AFF?style=flat&logo=posthog&logoColor=white)
+Strong typing, clean domain models, and small, well-tested changes hold it together.
 
-**Infra & Tooling**
-&nbsp;
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+<table>
+  <tr><td><b>App</b></td><td>TypeScript, Next.js, React, Node.js, Tailwind CSS, Zod</td></tr>
+  <tr><td><b>Data and real-time</b></td><td>MongoDB, Mongoose, Redis, Socket.IO</td></tr>
+  <tr><td><b>Payments, testing, analytics</b></td><td>Stripe, Vitest, PostHog</td></tr>
+  <tr><td><b>Infrastructure</b></td><td>Cloudflare, Vercel, AWS, Linux, Git</td></tr>
+</table>
 
----
+Building something with payments, marketplaces or auth in it? I'm always happy to talk shop.
 
-### Let's Chat
-
-Always happy to talk shop! Payments, marketplaces, auth, or whatever you're building. You can also just go see the work live at **[PlayerBay](https://www.playerbay.com)**.
-
-<p>
-  <a href="https://www.playerbay.com" title="Visit PlayerBay">
-    <img src="https://img.shields.io/badge/PlayerBay-%230B5FFF.svg?style=for-the-badge&logo=gamepad&logoColor=white" alt="PlayerBay Badge" />
-  </a>
-  <a href="https://linkedin.com/in/knappcharles" title="Connect on LinkedIn">
-    <img src="https://img.shields.io/badge/LinkedIn-%231E77B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge" />
-  </a>
-  <a href="https://codepen.com/charlesknapp" title="View my CodePen">
-    <img src="https://img.shields.io/badge/CodePen-white?style=for-the-badge&logo=codepen&logoColor=black" alt="CodePen Badge" />
-  </a>
-  <a href="https://instagram.com/charley.web" title="Follow on Instagram">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram Badge" />
-  </a>
-</p>
+**[PlayerBay](https://www.playerbay.com)** &nbsp;&nbsp; **[LinkedIn](https://linkedin.com/in/knappcharles)** &nbsp;&nbsp; **[CodePen](https://codepen.io/charlesknapp)** &nbsp;&nbsp; **[Instagram](https://instagram.com/charley.web)**
