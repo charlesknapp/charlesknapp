@@ -13,7 +13,7 @@ The line at the top is my real activity, redrawn daily by
   <img src="./pulse-light.svg" width="100%" alt="My GitHub activity over the past year" title="My past year on GitHub, redrawn daily">
 </picture>
 
-I'm co-founder and CTO of **[PlayerBay](https://www.playerbay.com)**, a gaming marketplace I'm building end to end, from the database schema to the checkout button. I'm at my best in the high-stakes parts:
+I'm co-founder and CTO of **[PlayerBay](https://www.playerbay.com)**, a gaming marketplace I'm building end to end. I'm at my best in the high-stakes parts:
 
 **Payments.** Card and crypto, escrow, payouts, refunds, fraud and velocity controls.
 
